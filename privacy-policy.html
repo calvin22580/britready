@@ -117,19 +117,19 @@
   <p>You can use every study feature in the app without allowing partner ad measurement. This setting starts <strong>off by default</strong> and is separate from general usage sharing.</p>
   <p>Optional live partner ad measurement activates only on a verified App Store installation when all three settings below are on at the same time.</p>
   <ul>
-    <li>You switch on <strong>"Allow partner ad measurement"</strong> in <strong>Settings</strong> under <strong>Ad measurement (optional)</strong>, or via <strong>"Ad measurement options"</strong> during initial setup.</li>
+    <li>You switch on <strong>"Allow partner ad measurement"</strong> in <strong>Settings</strong> under <strong>Partner ad measurement (optional)</strong>, or via <strong>"Ad measurement options"</strong> during initial setup.</li>
     <li>You choose <strong>Allow</strong> when iOS shows the App Tracking Transparency (ATT) permission prompt, or turn on <strong>Allow Tracking</strong> for <strong>Life in UK</strong> in your device's <strong>Settings</strong> app.</li>
-    <li>You choose to share usage data under <strong>Settings → Privacy</strong>.</li>
+    <li>You turn on <strong>“Share usage data”</strong> under <strong>Settings → Privacy</strong> or in <strong>“Ad measurement options”</strong> during setup.</li>
   </ul>
   <p>Leaving partner ad measurement off, or declining the iOS tracking prompt, does not restrict any part of the app.</p>
 
   <h3 id="branch-sdk-data">What Branch receives if you opt in</h3>
   <p>If you opt in and allow tracking on a verified App Store installation, the app enables the Branch SDK (provided by Branch Metrics, Inc.) to help us understand which adverts led people to download the app and buy Full Access. When active, Branch can receive the following information.</p>
   <ul>
-    <li>Device and advertising identifiers, including Apple's Advertising Identifier (IDFA) when iOS tracking permission is allowed, plus Branch's own SDK identifiers.</li>
-    <li>Technical details about your device, operating system and app version.</li>
-    <li>Your IP address.</li>
-    <li>App events such as installing or opening the app.</li>
+    <li>Device and advertising identifiers, including Apple's Advertising Identifier (IDFA) when iOS tracking permission is allowed, the identifier Apple provides for apps from the same developer (IDFV) and Branch’s own identifiers.</li>
+    <li>Your device model, operating system, app version, device language, country and region settings, time zone and network type.</li>
+    <li>Your public IP address and the local IP address your device uses on its network.</li>
+    <li>App events such as installing or opening the app, and the times when you installed or updated it.</li>
   </ul>
   <p>If you make your <strong>first eligible paid Full Access purchase</strong> after opting in, the app tells Branch only whether a one-off purchase (such as Lifetime) or a paid subscription occurred. We exclude free trials, renewals, upgrades, restores, offer codes, family-shared access and transactions already revoked or refunded when checked. We also exclude purchases if we find an earlier purchase. If you later receive a refund, that does not remove an event already sent.</p>
 
@@ -150,7 +150,7 @@
   <h3 id="partner-policies-and-withdrawal">Withdrawing consent, re-consent and partner policies</h3>
   <p>You can stop future partner ad measurement from the app at any time in any of three ways.</p>
   <ul>
-    <li>Turn off <strong>"Allow partner ad measurement"</strong> in the app's <strong>Settings</strong> under <strong>Ad measurement (optional)</strong>.</li>
+    <li>Turn off <strong>"Allow partner ad measurement"</strong> in the app's <strong>Settings</strong> under <strong>Partner ad measurement (optional)</strong>.</li>
     <li>Turn off usage sharing under <strong>Settings → Privacy</strong> in the app.</li>
     <li>Turn off <strong>Allow Tracking</strong> for <strong>Life in UK</strong> in your iPhone or iPad's <strong>Settings</strong> app.</li>
   </ul>
@@ -158,7 +158,7 @@
   <p>Branch and OpenAI may process data outside the United Kingdom, including in the United States. To see how they handle and retain data, and how to use their privacy options, read <a href="https://legal.branch.io/saas/privacy-policy/">Branch's Privacy Policy</a>, <a href="https://help.branch.io/account-hub/docs/data-retention-policy">Branch's Data Retention Policy</a> and <a href="https://openai.com/policies/privacy-policy/">OpenAI's Privacy Policy</a>.</p>
 
   <h2 id="usage-and-analytics">Usage analytics, crash reports and independent ad measurement</h2>
-  <p><strong>Version 3.3.</strong> Usage sharing starts off even if you used an earlier version. If you choose to share usage data, the app sends usage, purchase and crash reports to PostHog. Measuring Apple and Google adverts requires a further choice. This is separate from measuring ChatGPT adverts through Branch. Turning off usage sharing stops both types of ad measurement. Switching usage sharing back on does not turn either of them back on.</p>
+  <p><strong>Version 3.3.</strong> Usage sharing starts off even if you used an earlier version. If you choose to share usage data, the app sends usage, purchase and crash reports to PostHog. To measure Apple and Google adverts, you also need to turn on <strong>“Allow Apple Ads and Google ad measurement”</strong> under <strong>Ad measurement (optional)</strong>. This is separate from measuring ChatGPT adverts through Branch. Turning off usage sharing stops both types of ad measurement. Switching usage sharing back on does not turn either of them back on.</p>
   <p><strong>Version 3.1 and earlier.</strong> Where these features are available, the app uses one switch in Settings → Privacy called “Share anonymous usage data”. It starts on and controls usage reports, crash reports and Apple and Google ad measurement together. The reports use installation identifiers, so they can link events from the same installation.</p>
 
   <h3 id="usage-analytics">Usage analytics (PostHog)</h3>
