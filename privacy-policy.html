@@ -5,69 +5,244 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Life in UK Practice – Privacy Policy</title>
 <style>
-  :root { --text: #1b1f24; --muted: #5b6470; --bg: #ffffff; --accent: #1646a8; }
-  @media (prefers-color-scheme: dark) { :root { --text: #eef1f5; --muted: #a8b0bb; --bg: #0f1216; --accent: #6e9bff; } }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  :root {
+    color-scheme: light dark;
+    --text: #1b1f24;
+    --muted: #5b6470;
+    --bg: #ffffff;
+    --card: #f3f5f8;
+    --border: #d8dee6;
+    --accent: #1646a8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #eef1f5;
+      --muted: #a8b0bb;
+      --bg: #0f1216;
+      --card: #1a1f26;
+      --border: #2c3440;
+      --accent: #6e9bff;
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    overflow-wrap: break-word;
+  }
   main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
-  h1 { font-size: 2rem; margin: 0 0 4px; }
-  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.25rem 0 0.75rem; scroll-margin-top: 16px; }
+  h3 { font-size: 1.08rem; line-height: 1.35; margin: 1.5rem 0 0.5rem; scroll-margin-top: 16px; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.35rem; }
+  li { margin-bottom: 0.4rem; }
   .muted { color: var(--muted); }
-  a { color: var(--accent); }
+  .summary {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 1.25rem 0 1.5rem;
+  }
+  .summary p:last-child, .summary ul:last-child { margin-bottom: 0; }
+  nav.toc {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin: 0 0 1.75rem;
+  }
+  nav.toc p { font-weight: 600; margin: 0 0 0.5rem; }
+  nav.toc ul { margin: 0; padding-left: 1.2rem; }
+  nav.toc li { margin-bottom: 0.35rem; }
+  a { color: var(--accent); text-underline-offset: 0.15em; overflow-wrap: anywhere; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  code { font-size: 0.92em; overflow-wrap: anywhere; }
+  @media (max-width: 480px) {
+    main { padding: 24px 16px 48px; }
+    h1 { font-size: 1.65rem; }
+    h2 { font-size: 1.2rem; }
+    .summary, nav.toc { padding: 14px; }
+  }
 </style>
 </head>
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Life in UK Practice · Last updated: 14 November 2026</p>
+  <p class="muted">Life in UK Practice (iOS) · Last updated 14 December 2026</p>
 
-  <p>This policy explains how the Life in UK Practice iOS app ("the app"), called "Practice: Life in UK Test" (followed by the year) on the App Store, handles your information. In short, <strong>the app collects no personal data unless you choose to give it</strong>: it sends anonymous usage counts, which you can turn off, and your email address only if you ask for a question a day by email.</p>
+  <p>This policy explains how the Life in UK Practice app for iPhone and iPad ("the app") — listed on the UK App Store as "Life in UK Test 2027 Exam Prep" (and previously or in some regions as "Practice: Life in UK Test" followed by the year) — handles your information. On your Home Screen and in your device's Settings app, it appears as "Life in UK".</p>
 
-  <h2>Who we are</h2>
-  <p>The app is published by Calvin Holloway, a sole trader based in the United Kingdom. Postal address: 128 City Road, London EC1V 2NX, United Kingdom. Contact: <a href="mailto:support@steadylamp.com">support@steadylamp.com</a>.</p>
+  <div class="summary" role="region" aria-label="Key points">
+    <p><strong>Key points</strong></p>
+    <ul>
+      <li><strong>No user accounts and no in-app adverts.</strong> Your individual answers and saved questions are stored on your device and in any backups you enable. Usage reports can include summary scores and study milestones.</li>
+      <li><strong>Optional ad measurement is off by default.</strong> In version 3.3, you can allow Branch to measure results from our adverts. This requires a separate choice in the app, iOS tracking permission and usage sharing. Version 3.1 and earlier do not use Branch.</li>
+      <li><strong>Usage reports and ad measurement.</strong> Version 3.3 starts with these choices off, including after an upgrade. You can share usage and crash reports, then decide separately whether to allow Apple and Google ad measurement or Branch measurement. You can change your choices in Settings at any time.</li>
+      <li><strong>Daily question emails are paused.</strong> New sign-ups and in-app unsubscribes are unavailable while the email service is paused. Study reminders are separate and run locally on your device.</li>
+    </ul>
+  </div>
 
-  <h2>Information we collect</h2>
-  <p>The app has no user accounts and doesn't send your answers, progress or settings to us or to anyone else. It shows no ads and doesn't track you across other companies' apps or websites.</p>
-  <h3>Anonymous usage counts</h3>
-  <p>From version 1.2 the app sends anonymous counts of how it is used, so we can see which features help and fix what doesn't. These are events such as "app opened", "practice started" or "mock test finished" (with the kind of practice, the number of questions and the score), "purchase screen shown", "plan bought" (weekly, monthly or lifetime), and changes to the help language or appearance. Each comes with the app and iOS versions, the language you chose for the notes and your phone's main language (just the language, such as "English", not your region), and a random id made by the app on your device, which isn't linked to you, your Apple Account or your device's own identifiers, and is removed if you delete the app.</p>
-  <p>They don't include your name, email, location, answers to individual questions, test date or anything you type. We don't use them for advertising, don't build profiles of people and don't sell or share them.</p>
-  <p>They are processed for us by PostHog Inc. (posthog.com), on servers in the United States, under the UK's data protection safeguards for international transfers. PostHog is set not to store IP addresses or work out a location. We keep the counts for up to 12 months. Our basis is our legitimate interest in improving the app (UK GDPR Article 6(1)(f)).</p>
-  <p><strong>To turn them off</strong>, go to Settings → Privacy in the app and turn off "Share anonymous usage data". Nothing more is sent from then on.</p>
-  <p>From version 1.6, if the app crashes while "Share anonymous usage data" is on, the next time you open it, it sends a crash report through PostHog (as above) with the same anonymous details: the kind of crash, a short technical message, the app and iOS version, and a list of the places in the app's code where it happened. iOS's MetricKit gives the app this report. It holds nothing you typed or answered and no name, email or test date. With "Share anonymous usage data" off, no crash report is sent. We keep crash reports for up to 12 months, to find and fix the problem. Our basis is our legitimate interest in keeping the app working (UK GDPR Article 6(1)(f)).</p>
-  <p>From version 1.5, when you buy Full Access while "Share anonymous usage data" is on, the app gives Apple the same random id with the purchase, so Apple's notices to us about renewals, cancelled free trials and refunds can be matched to the anonymous counts. It isn't sent with purchases while that setting is off.</p>
-  <h3>Feedback you send</h3>
-  <p>From version 1.5, if you write something in the app's feedback box and tap Send, the text is sent to us through PostHog (as above), with the same anonymous details as the usage counts, such as the app version, so we can improve the app. If "Share anonymous usage data" is off, it goes with a one-off random id instead of this install's, so it can't be joined to anything else. It isn't linked to your name or email, so we can't reply; please don't include personal details. It is sent only when you tap Send, whether or not "Share anonymous usage data" is on. We keep feedback for up to 12 months. Our basis is our legitimate interest in improving the app (UK GDPR Article 6(1)(f)).</p>
-  <h3>Question of the day by email</h3>
-  <p>From version 1.5, Settings has a switch, "Email me a question a day". It is off unless you turn it on, and the app never asks for your email address anywhere else. If you turn it on and enter your email address, the app sends the address to our server and we email you a link to confirm it is yours. Once you confirm, we send one practice question a day to that address. We use the address only for this. We don't use it for advertising by anyone else, and we don't sell or share it. It isn't joined to the anonymous usage counts or to your progress, which stays on your device.</p>
-  <p>Our basis is your consent (UK GDPR Article 6(1)(a)), which you can withdraw at any time: use the unsubscribe link in any of the emails, turn the switch off in Settings, or email us. We keep your address while you're subscribed. If you unsubscribe, or never confirm, we delete it within 30 days. The address is stored by Supabase (in the European Union) and the emails are sent by Resend (from servers in the European Union); both act only on our behalf. The emails come from hello@lifeintheukquestions.co.uk, the address of our website, Life in the UK Questions, which runs the same service.</p>
-  <h3>Measuring our Google ads</h3>
-  <p>From version 1.5, if "Share anonymous usage data" is on, the app also tells Google Analytics for Firebase (Google LLC) when it is first opened and when Full Access is bought, with the plan and price. Google's software also records basic app events by itself, such as when the app is opened (sessions), how long it is used, and app and system updates, with the device model and app and system versions. This lets Google tell us how many people who found the app through our Google ads went on to install it and buy, so we can stop paying for ads that don't work. Google receives a random id made by its software for this install of the app and your IP address, from which it works out an approximate location (city level). It doesn't receive your name, email, answers, test date or your device's advertising identifier. The app doesn't ask to track you and isn't linked to other apps' data. Google processes this under its terms for Google Analytics for Firebase and may store it outside the UK under the UK's data protection safeguards for international transfers. The data isn't used to personalise ads. Google keeps it for 2 months for exploration reports, and we keep the totals. Our basis is our legitimate interest in knowing which advertising works (UK GDPR Article 6(1)(f)). Turning off "Share anonymous usage data" stops this too.</p>
-  <p>If you choose to email us, for example with "Report a problem" under a question, your email app sends us your message, your email address and the details it shows (such as the question's ID and the app and iOS versions). We use them only to reply and to fix the question, on the basis of our legitimate interest in answering you and correcting the app (UK GDPR Article 6(1)(f)), and we don't share them with anyone else. Our email is hosted by Apple (iCloud Mail), which handles it only on our behalf and may store it outside the UK under the UK's data protection safeguards for international transfers.</p>
+  <nav class="toc" aria-label="On this page">
+    <p>Contents</p>
+    <ul>
+      <li><a href="#who-we-are">Who we are</a></li>
+      <li><a href="#optional-partner-ad-measurement">Optional partner ad measurement in version 3.3</a></li>
+      <li><a href="#usage-and-analytics">Usage analytics, crash reports and independent ad measurement</a></li>
+      <li><a href="#feedback-and-contact">Feedback, support emails and paused daily emails</a></li>
+      <li><a href="#stored-on-device">Information stored on your device</a></li>
+      <li><a href="#purchases-and-subscriptions">Purchases and subscriptions</a></li>
+      <li><a href="#notifications">Notifications</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#retention">How long we keep information</a></li>
+      <li><a href="#your-rights">Your rights and how to contact us</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#disclaimer">Disclaimer</a></li>
+    </ul>
+  </nav>
 
-  <h2>Information stored on your device</h2>
-  <p>To work, the app saves the following <em>only on your device</em>:</p>
+  <h2 id="who-we-are">Who we are</h2>
+  <p>Calvin Holloway, a sole trader based in the United Kingdom, publishes the app and is the data controller for the iOS app. Postal address: 128 City Road, London EC1V 2NX, United Kingdom. Contact: <a href="mailto:support@steadylamp.com">support@steadylamp.com</a>.</p>
+
+  <h2 id="optional-partner-ad-measurement">Optional partner ad measurement in version 3.3</h2>
+  <p>Live partner ad measurement requires a verified App Store installation of version 3.3 with Branch included. TestFlight and sandbox purchases do not count as live conversions.</p>
+
+  <h3 id="partner-opt-in">Separate opt-in, iOS tracking permission and usage sharing</h3>
+  <p>You can use every study feature in the app without allowing partner ad measurement. This setting starts <strong>off by default</strong> and is separate from general usage sharing.</p>
+  <p>Optional live partner ad measurement activates only on a verified App Store installation when all three settings below are on at the same time.</p>
   <ul>
-    <li>your answers, study progress, saved questions and mock test results;</li>
-    <li>your settings, such as your test date, reminder time and haptics preference;</li>
-    <li>whether you have Full Access.</li>
+    <li>You switch on <strong>"Allow partner ad measurement"</strong> in <strong>Settings</strong> under <strong>Partner ad measurement (optional)</strong>, or via <strong>"Ad measurement options"</strong> during initial setup.</li>
+    <li>You choose <strong>Allow</strong> when iOS shows the App Tracking Transparency (ATT) permission prompt, or turn on <strong>Allow Tracking</strong> for <strong>Life in UK</strong> in your device's <strong>Settings</strong> app.</li>
+    <li>You turn on <strong>“Share usage data”</strong> under <strong>Settings → Privacy</strong> or in <strong>“Ad measurement options”</strong> during setup.</li>
   </ul>
-  <p>This data stays on your device, apart from the anonymous counts above and being included in your own iCloud or computer backups if you use them. <strong>Settings → Reset all progress</strong> in the app clears your answers, progress, saved questions and test results (your test date and settings stay). Deleting the app removes all of it.</p>
+  <p>Leaving partner ad measurement off, or declining the iOS tracking prompt, does not restrict any part of the app.</p>
 
-  <h2>Purchases and subscriptions</h2>
-  <p>In-app purchases and subscriptions, including renewals, cancellations and refunds, are handled entirely by Apple through the App Store. Neither the app nor we receive your payment details, and we don't receive your name or Apple Account information. Apple's handling of this data is covered by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+  <h3 id="branch-sdk-data">What Branch receives if you opt in</h3>
+  <p>If you opt in and allow tracking on a verified App Store installation, the app enables the Branch SDK (provided by Branch Metrics, Inc.) to help us understand which adverts led people to download the app and buy Full Access. When active, Branch can receive the following information.</p>
+  <ul>
+    <li>Device and advertising identifiers, including Apple's Advertising Identifier (IDFA) when iOS tracking permission is allowed, the identifier Apple provides for apps from the same developer (IDFV) and Branch’s own identifiers.</li>
+    <li>Your device model, operating system, app version, device language, country and region settings, time zone and network type.</li>
+    <li>Your public IP address and the local IP address your device uses on its network.</li>
+    <li>App events such as installing or opening the app, and the times when you installed or updated it.</li>
+  </ul>
+  <p>If you make your <strong>first eligible paid Full Access purchase</strong> after opting in, the app tells Branch only whether a one-off purchase (such as Lifetime) or a paid subscription occurred. We exclude free trials, renewals, upgrades, restores, offer codes, family-shared access and transactions already revoked or refunded when checked. We also exclude purchases if we find an earlier purchase. If you later receive a refund, that does not remove an event already sent.</p>
 
-  <h2>Notifications</h2>
-  <p>If you turn on daily reminders, the app schedules them locally on your device. No push notification service is used and no data is sent anywhere.</p>
+  <h3 id="openai-postbacks">What Branch may send to OpenAI</h3>
+  <p><strong>No events are sent to OpenAI until partner event forwarding is configured in Branch.</strong> Once configured, Branch can tell OpenAI about eligible installs and first payments attributed to our ChatGPT adverts. We use these reports to measure which adverts work. Reports can include the following details.</p>
+  <ul>
+    <li>An event reference, timestamp and generic event type, such as a first eligible paid purchase or paid subscription (and eligible installs only if install forwarding is separately enabled).</li>
+    <li>An advert click reference, such as OpenAI's click reference parameter, if available.</li>
+    <li>Connection and device details, including your IP address, browser or device details and an approximate location derived from your IP address.</li>
+  </ul>
 
-  <h2>Children</h2>
-  <p>The app is a general study aid and doesn't knowingly collect information from anyone, including children.</p>
+  <h3 id="pre-install-links">Advert links clicked before installation</h3>
+  <p>If you tap an advert link (for example in ChatGPT) before downloading the app, that link may pass through Branch before opening the App Store. That pre-install click occurs outside the app, before you install it or give any consent in the app. When it happens, Branch can receive your IP address, browser or device details and campaign or click parameters from the link.</p>
 
-  <h2>Your rights</h2>
-  <p>If you email us, we keep the conversation for up to 12 months after it ends and then delete it. You can ask us to see, correct or delete what we hold, or object to or restrict how we use it, by emailing us. Everything else stays on your device, under your control. If you have any questions, contact us at the address above. You also have the right to complain to the UK Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>).</p>
+  <h3 id="excluded-partner-fields">Information we do not add to partner events</h3>
+  <p>We do <strong>not</strong> add your name, email address, citizenship or immigration status, answers to questions, mock test scores, study progress, chosen help language, test date, plan name, price, currency, order or transaction number, payment details or account identifier to Branch or OpenAI conversion events. Even without those details, a conversion event still indicates that a first eligible paid purchase or paid subscription took place in this study app.</p>
 
-  <h2>Changes to this policy</h2>
-  <p>If this policy changes, we'll update this page and the "last updated" date above. If we ever start collecting more, we'll update the policy and the app's App Store privacy details before doing so.</p>
+  <h3 id="partner-policies-and-withdrawal">Withdrawing consent, re-consent and partner policies</h3>
+  <p>You can stop future partner ad measurement from the app at any time in any of three ways.</p>
+  <ul>
+    <li>Turn off <strong>"Allow partner ad measurement"</strong> in the app's <strong>Settings</strong> under <strong>Partner ad measurement (optional)</strong>.</li>
+    <li>Turn off usage sharing under <strong>Settings → Privacy</strong> in the app.</li>
+    <li>Turn off <strong>Allow Tracking</strong> for <strong>Life in UK</strong> in your iPhone or iPad's <strong>Settings</strong> app.</li>
+  </ul>
+  <p>When you withdraw, the app stops the active Branch session, disables Branch tracking, clears queued requests and local Branch identifiers on your device, cancels active Branch requests where possible and stops future partner events from the app. Turning a setting off stops future sharing from the app, but <strong>does not undo or automatically delete</strong> information already sent to Branch or forwarded to OpenAI. Because withdrawing clears local Branch identifiers on your device, re-consenting later may register a fresh install with Branch.</p>
+  <p>Branch and OpenAI may process data outside the United Kingdom, including in the United States. To see how they handle and retain data, and how to use their privacy options, read <a href="https://legal.branch.io/saas/privacy-policy/">Branch's Privacy Policy</a>, <a href="https://help.branch.io/account-hub/docs/data-retention-policy">Branch's Data Retention Policy</a> and <a href="https://openai.com/policies/privacy-policy/">OpenAI's Privacy Policy</a>.</p>
 
-  <h2>Disclaimer</h2>
+  <h2 id="usage-and-analytics">Usage analytics, crash reports and independent ad measurement</h2>
+  <p><strong>Version 3.3.</strong> Usage sharing starts off even if you used an earlier version. If you choose to share usage data, the app sends usage, purchase and crash reports to PostHog. To measure Apple and Google adverts, you also need to turn on <strong>“Allow Apple Ads and Google ad measurement”</strong> under <strong>Ad measurement (optional)</strong>. This is separate from measuring ChatGPT adverts through Branch. Turning off usage sharing stops both types of ad measurement. Switching usage sharing back on does not turn either of them back on.</p>
+  <p><strong>Version 3.1 and earlier.</strong> Where these features are available, the app uses one switch in Settings → Privacy called “Share anonymous usage data”. It starts on and controls usage reports, crash reports and Apple and Google ad measurement together. The reports use installation identifiers, so they can link events from the same installation.</p>
+
+  <h3 id="usage-analytics">Usage analytics (PostHog)</h3>
+  <p>From version 1.2, while usage sharing is on, the app sends usage events to PostHog (PostHog Inc., US cloud). These events cover the activity below.</p>
+  <ul>
+    <li>App opens and onboarding steps, including whether you tried the optional setup sample question without recording the answer you chose.</li>
+    <li>Practice sessions and mock tests started, finished or left early, including the type of practice, number of questions and summary score, never your answers to individual questions.</li>
+    <li>Progress through the plans screen, including whether prices loaded, whether a checkout was started, cancelled, pending or failed, whether a plan was bought and explicit exits from the plans screen.</li>
+    <li>Study milestones and preferences, including Ready progress milestones, daily goal streaks, reminder choices and notification taps, widget and review-prompt interactions, appearance and help-language changes (including requests for extra help languages), whether a test date was set as a broad time bucket (never the actual date) and your self-reported real test result if you choose to enter it.</li>
+  </ul>
+  <p>Each event carries a random installation identifier generated on your device (not your name, email address or Apple Account, and removed if you delete the app), whole days since the install's first event, your Full Access status and plan type, app and iOS versions, device type (iPhone or iPad), chosen help language, your device's main language code (language only, not region) and, if Apple Ads measurement is on, any available attribution summary. The app asks PostHog not to look up geographic location from IP addresses and not to create person profiles. Events are sent to PostHog's servers in the United States. See <a href="https://posthog.com/privacy">PostHog's Privacy Policy</a> for how PostHog handles data.</p>
+
+  <h3 id="apple-ads-attribution">Apple Ads attribution (Apple AdServices)</h3>
+  <p>When Apple and Google ad measurement is on, the app uses Apple's AdServices framework once per installation to ask Apple whether an Apple Ads campaign led to the download. This uses an on-device token from Apple and does not show the iOS App Tracking Transparency prompt.</p>
+  <p>If Apple credits an Apple Ads campaign, Apple returns campaign, ad group, ad and keyword identifiers and the attribution type, and we omit country or region. If Apple does not credit an Apple Ads campaign, the app records only that Apple did not attribute the download to Apple Ads. The app sends that result to PostHog under the same random installation identifier and attaches the attribution summary to usage events while this measurement is on. Turning off ad measurement for Apple and Google cancels any in-flight lookup and stops future attribution requests from the app. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a> for Apple's handling of AdServices.</p>
+
+  <h3 id="google-analytics-for-firebase">Google Analytics for Firebase (Google Ads measurement)</h3>
+  <p>When Apple and Google ad measurement is on, the app enables Google Analytics for Firebase (Google LLC) so we can measure whether our Google adverts lead to installations and Full Access purchases. The app logs Full Access purchase events with the plan, price and currency, and Firebase logs automatic lifecycle events such as first open, session starts, engagement time and app or operating system updates, together with device model, app version and iOS version.</p>
+  <p>We configure Firebase with IDFV collection, ad personalisation signals, automatic screen reporting and default Firebase data collection switched off, and include Google's SKAdNetwork identifier so Apple can report aggregate Google Ads installs. When enabled, Google receives a Firebase app-instance identifier, your IP address (from which Google derives an approximate city-level location) and technical SDK diagnostics. We do not send Google your name, email address, answers or test date. Google may process this data outside the United Kingdom. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a> for how Google handles data. Turning off ad measurement for Apple and Google switches off Firebase Analytics collection from the app going forward, without deleting data already sent to Google.</p>
+
+  <h3 id="crash-reports">Crash reports</h3>
+  <p>From version 1.6, if the app crashes while usage sharing is on, iOS MetricKit provides a crash diagnostic (usually the next time you open the app) that the app sends to PostHog under the same random installation identifier. The report contains the crash type, a short technical message, app and iOS versions and technical call-stack references, and never includes your answers, anything you typed, your name, your email address or your test date. When usage sharing is off, crash diagnostics are discarded and not sent.</p>
+
+  <h3 id="purchase-analytics">Purchase analytics and App Store Server Notifications</h3>
+  <p>From version 1.5, when you buy Full Access while usage sharing is on, the app passes the same random installation identifier to Apple as a purchase token. This lets us match Apple's server notices about renewals, cancelled trials and refunds to installation-level purchase counts in our analytics. When usage sharing is off, no identifier is attached to purchases.</p>
+
+  <h3 id="stopping-usage-sharing">Turning off usage sharing</h3>
+  <p>Turn off usage sharing under <strong>Settings → Privacy</strong>. The app clears queued usage events, cancels any pending Apple Ads lookup and stops Firebase Analytics collection, future crash reports and analytics tokens on new purchases. In version 3.3 this also stops sharing with Branch. Turning it off does not delete events already sent.</p>
+
+  <h2 id="feedback-and-contact">Feedback, support emails and paused daily emails</h2>
+
+  <h3 id="feedback">Feedback you send in the app</h3>
+  <p>From version 1.5, if you write a message in <strong>Settings → Send feedback</strong> and tap <strong>Send</strong>, the message is sent to PostHog with basic app and device details (app version, iOS version, device type, help language, device language code and Full Access status) so we can improve the app. Because you actively choose to send it, feedback is still sent if usage sharing is off. In that case it goes with a one-off random identifier and without your installation identifier or install attribution details, so it cannot be joined to your install's usage events. Feedback is not linked to your name or email address, so we cannot reply. Please do not include personal details, and email <a href="mailto:support@steadylamp.com">support@steadylamp.com</a> instead if you want a reply.</p>
+
+  <h3 id="daily-email">Question of the day by email (paused)</h3>
+  <p>Optional daily practice question emails are <strong>paused</strong>. Earlier versions of the app (from version 1.5) offered an off-by-default switch, <strong>"Email me a question a day"</strong>, which sent an entered email address to our website (<code>lifeintheukquestions.co.uk</code>) to confirm the address before emailing one practice question a day.</p>
+  <p>While the service is paused, new sign-ups and in-app unsubscribes are unavailable and no daily question emails are sent.</p>
+  <ul>
+    <li>In version 3.3, if you have not previously saved an email address on your device, this section is hidden in Settings. In earlier versions, the switch may still appear in Settings, though sign-ups and in-app unsubscribes do not work while paused.</li>
+    <li>The app does not send a saved email address to the daily email service while it is paused. If you signed up before the pause, the service may already have a copy.</li>
+    <li>If you previously signed up and want your email address removed, email <a href="mailto:support@steadylamp.com">support@steadylamp.com</a> or visit our <a href="https://lifeintheukquestions.co.uk/support">support page</a>.</li>
+  </ul>
+  <p>Daily study reminders in the app are separate from email and run locally on your device.</p>
+
+  <h3 id="support-emails">When you email us</h3>
+  <p>If you contact us by email, for example via <strong>Settings → Contact support</strong> or <strong>"Report a problem"</strong> under a question, your mail app sends us your message, your email address and any pre-filled technical details shown in the draft (such as the question ID and your app and iOS versions). We use this information only to reply to you and fix reported problems. Our support mailbox is hosted with Apple (iCloud Mail). See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a> for how Apple handles mail data.</p>
+
+  <h2 id="stored-on-device">Information stored on your device</h2>
+  <p>To work, the app saves the following locally on your device.</p>
+  <ul>
+    <li>Your answers, study progress, saved questions, flashcards, notes read, mock test results and your real test outcome if you choose to record it.</li>
+    <li>Your preferences, such as your test date, reminder time, haptics, read-aloud, appearance and help language.</li>
+    <li>Whether you have Full Access and, if you previously entered one while daily emails were active, any saved daily-email address.</li>
+  </ul>
+  <p>This local data stays on your device, apart from the reporting described above and any standard iCloud or computer backups you enable yourself. <strong>Settings → Reset all progress</strong> clears your answers, test results, streak, saved questions, flashcards, notes read and unfinished sessions, while keeping your test date, preferences and purchase access. Deleting the app removes its local data from your device.</p>
+
+  <h2 id="purchases-and-subscriptions">Purchases and subscriptions</h2>
+  <p>In-app purchases and subscriptions, including billing, renewals, cancellations and refunds, are handled by Apple through the App Store. Neither the app nor we receive your payment card details, your name or your Apple Account credentials. Apple's handling of purchase data is covered by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+
+  <h2 id="notifications">Notifications</h2>
+  <p>If you turn on study reminders (or optional offer notifications where available), the app schedules them locally on your device using iOS notifications. No push notification server is used for reminders.</p>
+
+  <h2 id="children">Children</h2>
+  <p>The app is a general study aid for people preparing for the Life in the UK test and is not directed at children. We do not knowingly ask children for personal information. If you believe a child has sent us personal information, for example by email, please contact <a href="mailto:support@steadylamp.com">support@steadylamp.com</a> so we can remove it.</p>
+
+  <h2 id="retention">Why we use this information and how long we keep it</h2>
+  <p>We rely on your consent for optional usage reporting and ad measurement in version 3.3 and for daily question emails. We rely on our legitimate interests to answer support requests and act on feedback. In version 3.1 and earlier we have also relied on legitimate interests for app improvements, crash reports and measuring adverts. You can contact us to object to these uses.</p>
+  <p>We apply the following retention limits.</p>
+  <ul>
+    <li>We keep usage counts, crash reports and in-app feedback for up to 12 months. We keep support correspondence for up to 12 months after the conversation ends.</li>
+    <li>The daily email service keeps an address while you are subscribed. We delete your address within 30 days if you unsubscribe or never confirm. While the service is paused, please contact us directly to request removal.</li>
+    <li>The retention period for Google Analytics exploration reports is two months. We keep aggregate totals separately.</li>
+  </ul>
+  <p>For information about retention by Branch and OpenAI, see the <a href="#partner-policies-and-withdrawal">partner policies</a> above. You can also ask us about retention and the safeguards that apply to transfers outside the UK.</p>
+
+  <h2 id="your-rights">Your rights and how to contact us</h2>
+  <p>You can contact us to ask about personal data we hold about you, including requests to access, correct, delete or restrict it, to object to how it is used or to withdraw permission you have given. Email <a href="mailto:support@steadylamp.com">support@steadylamp.com</a> or write to the postal address in <a href="#who-we-are">Who we are</a>.</p>
+  <p>Because in-app analytics and attribution events use random or device-level identifiers rather than your name or email address, we may need extra details to find relevant records or may not be able to identify them directly. Stopping sharing in the app does not automatically erase data already received by third parties such as Branch, OpenAI, PostHog, Google or Apple, and you can also use the privacy options described in their policies linked above.</p>
+  <p>You can also contact or complain to the UK Information Commissioner's Office at <a href="https://ico.org.uk/">ico.org.uk</a>.</p>
+
+  <h2 id="changes">Changes to this policy</h2>
+  <p>If this policy changes, we will update this page and the "Last updated" date above. Before enabling new categories of data collection or tracking in a release, we will update this policy and the app's App Store privacy disclosures.</p>
+
+  <h2 id="disclaimer">Disclaimer</h2>
   <p class="muted">Life in UK Practice is an independent study aid. It is not affiliated with, endorsed by or connected to the Home Office, UK Visas and Immigration or any part of the UK Government.</p>
 </main>
 </body>
