@@ -82,8 +82,8 @@
   <div class="summary" role="region" aria-label="Key points">
     <p><strong>Key points</strong></p>
     <ul>
-      <li><strong>No user accounts and no in-app adverts.</strong> Your answers, study progress, saved questions, flashcards and study preferences stay on your device, and in your own iCloud or computer backups if you use them.</li>
-      <li><strong>Version 3.1 and earlier compared with enabled version 3.3 builds.</strong> Version 3.1 and earlier versions, and any version 3.3 build without partner ad measurement enabled, do <strong>not</strong> include the Branch SDK, do <strong>not</strong> ask for iOS tracking permission and do <strong>not</strong> send partner ad conversion events. In version 3.3 builds where optional live partner ad measurement is enabled, it requires a verified App Store installation, starts <strong>off by default</strong> and runs only if you separately opt in, allow iOS tracking permission and keep usage sharing on.</li>
+      <li><strong>No user accounts and no in-app adverts.</strong> Your individual answers and saved questions are stored on your device and in any backups you enable. Usage reports can include summary scores and study milestones.</li>
+      <li><strong>Optional ad measurement is off by default.</strong> In version 3.3, you can allow Branch to measure results from our adverts. This requires a separate choice in the app, iOS tracking permission and usage sharing. Version 3.1 and earlier do not use Branch.</li>
       <li><strong>Usage analytics, crash reports and separate install attribution.</strong> By default, the app sends usage events, crash diagnostics, purchase analytics, Apple Ads install attribution and Google Analytics for Firebase events using installation-level identifiers. You can turn all of these off at any time in <strong>Settings → Privacy → "Share anonymous usage data"</strong>.</li>
       <li><strong>Daily question emails are paused.</strong> New sign-ups and in-app unsubscribes are unavailable while the email service is paused. Study reminders are separate and run locally on your device.</li>
     </ul>
@@ -93,13 +93,14 @@
     <p>Contents</p>
     <ul>
       <li><a href="#who-we-are">Who we are</a></li>
-      <li><a href="#optional-partner-ad-measurement">Optional partner ad measurement (enabled version 3.3 builds)</a></li>
+      <li><a href="#optional-partner-ad-measurement">Optional partner ad measurement in version 3.3</a></li>
       <li><a href="#usage-and-analytics">Usage analytics, crash reports and independent ad measurement</a></li>
       <li><a href="#feedback-and-contact">Feedback, support emails and paused daily emails</a></li>
       <li><a href="#stored-on-device">Information stored on your device</a></li>
       <li><a href="#purchases-and-subscriptions">Purchases and subscriptions</a></li>
       <li><a href="#notifications">Notifications</a></li>
       <li><a href="#children">Children</a></li>
+      <li><a href="#retention">How long we keep information</a></li>
       <li><a href="#your-rights">Your rights and how to contact us</a></li>
       <li><a href="#changes">Changes to this policy</a></li>
       <li><a href="#disclaimer">Disclaimer</a></li>
@@ -107,10 +108,10 @@
   </nav>
 
   <h2 id="who-we-are">Who we are</h2>
-  <p>The app is published by Calvin Holloway, a sole trader based in the United Kingdom. Postal address: 128 City Road, London EC1V 2NX, United Kingdom. Contact: <a href="mailto:support@steadylamp.com">support@steadylamp.com</a>.</p>
+  <p>Calvin Holloway, a sole trader based in the United Kingdom, publishes the app and is the data controller for the iOS app. Postal address: 128 City Road, London EC1V 2NX, United Kingdom. Contact: <a href="mailto:support@steadylamp.com">support@steadylamp.com</a>.</p>
 
-  <h2 id="optional-partner-ad-measurement">Optional partner ad measurement (enabled version 3.3 builds)</h2>
-  <p><strong>Version 3.1 and earlier versions do not include this feature</strong>, and neither do version 3.3 builds without partner ad measurement enabled. Optional live partner ad measurement runs only on a verified App Store installation of an enabled version 3.3 build.</p>
+  <h2 id="optional-partner-ad-measurement">Optional partner ad measurement in version 3.3</h2>
+  <p>Live partner ad measurement requires a verified App Store installation of version 3.3 with Branch included. TestFlight and sandbox purchases do not count as live conversions.</p>
 
   <h3 id="partner-opt-in">Separate opt-in, iOS tracking permission and usage sharing</h3>
   <p>You can use every study feature in the app without allowing partner ad measurement. This setting starts <strong>off by default</strong> and is separate from general usage sharing.</p>
@@ -130,10 +131,10 @@
     <li>Your IP address.</li>
     <li>App events such as installing or opening the app.</li>
   </ul>
-  <p>If you make your <strong>first eligible paid Full Access purchase</strong> after opting in, the app tells Branch only whether a one-off purchase (such as Lifetime) or a paid subscription occurred. Free trials, renewals, upgrades, restores, offer codes, family-shared access, refunded purchases and purchases where earlier purchase history is present are excluded.</p>
+  <p>If you make your <strong>first eligible paid Full Access purchase</strong> after opting in, the app tells Branch only whether a one-off purchase (such as Lifetime) or a paid subscription occurred. We exclude free trials, renewals, upgrades, restores, offer codes, family-shared access and transactions already revoked or refunded when checked. We also exclude purchases if we find an earlier purchase. A later refund does not remove an event already sent.</p>
 
-  <h3 id="openai-postbacks">Eligible OpenAI Ads attributed conversion postbacks</h3>
-  <p><strong>No events are sent to OpenAI until partner event forwarding is configured in Branch.</strong> Once configured, for eligible conversions attributed to our ChatGPT adverts, Branch can send server-to-server conversion postbacks to OpenAI to help us measure whether our adverts work. Those postbacks can include the following details.</p>
+  <h3 id="openai-postbacks">What Branch may send to OpenAI</h3>
+  <p><strong>No events are sent to OpenAI until partner event forwarding is configured in Branch.</strong> Once configured, Branch can tell OpenAI about eligible installs and first payments attributed to our ChatGPT adverts. We use these reports to measure which adverts work. Reports can include the following details.</p>
   <ul>
     <li>An event reference, timestamp and generic event type, such as a first eligible paid purchase or paid subscription (and eligible installs only if install forwarding is separately enabled).</li>
     <li>An advert click reference, such as OpenAI's click reference parameter, if available.</li>
@@ -196,7 +197,7 @@
   <p>While the service is paused, new sign-ups and in-app unsubscribes are unavailable and no daily question emails are sent.</p>
   <ul>
     <li>In version 3.3, if you have not previously saved an email address on your device, this section is hidden in Settings. In earlier versions, the switch may still appear in Settings, though sign-ups and in-app unsubscribes do not work while paused.</li>
-    <li>If you previously saved an email address on your device, it stays only on your device while paused and nothing is sent from the app.</li>
+    <li>The app does not send a saved email address to the daily email service while it is paused. If you signed up before the pause, the service may already have a copy.</li>
     <li>If you previously signed up and want your email address removed, email <a href="mailto:support@steadylamp.com">support@steadylamp.com</a> or visit our <a href="https://lifeintheukquestions.co.uk/support">support page</a>.</li>
   </ul>
   <p>Daily study reminders in the app are separate from email and run locally on your device.</p>
@@ -221,6 +222,16 @@
 
   <h2 id="children">Children</h2>
   <p>The app is a general study aid for people preparing for the Life in the UK test and is not directed at children. We do not knowingly ask children for personal information. If you believe a child has sent us personal information, for example by email, please contact <a href="mailto:support@steadylamp.com">support@steadylamp.com</a> so we can remove it.</p>
+
+  <h2 id="retention">Why we use this information and how long we keep it</h2>
+  <p>We rely on your consent for optional partner ad measurement and for daily question emails. We have a legitimate interest in answering your support requests, fixing crashes and improving how the app works. You can contact us to object to that use.</p>
+  <p>Our existing retention limits continue to apply.</p>
+  <ul>
+    <li>We keep usage counts, crash reports and in-app feedback for up to 12 months. We keep support correspondence for up to 12 months after the conversation ends.</li>
+    <li>The daily email service keeps an address while you are subscribed. We delete your address within 30 days if you unsubscribe or never confirm. While the service is paused, please contact us directly to request removal.</li>
+    <li>The retention period for Google Analytics exploration reports is two months. We keep aggregate totals separately.</li>
+  </ul>
+  <p>For information about retention by Branch and OpenAI, see the <a href="#partner-policies-and-withdrawal">partner policies</a> above. You can also ask us about retention and the safeguards that apply to transfers outside the UK.</p>
 
   <h2 id="your-rights">Your rights and how to contact us</h2>
   <p>You can contact us to ask about personal data we hold about you, including requests to access, correct, delete or restrict it, to object to how it is used or to withdraw permission you have given. Email <a href="mailto:support@steadylamp.com">support@steadylamp.com</a> or write to the postal address in <a href="#who-we-are">Who we are</a>.</p>
