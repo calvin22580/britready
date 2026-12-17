@@ -12,6 +12,7 @@
   h1 { font-size: 2rem; margin: 0 0 4px; }
   details { background: var(--card); border-radius: 12px; padding: 14px 16px; margin: 10px 0; }
   summary { font-weight: 600; cursor: pointer; }
+  blockquote { margin: 1em 0; padding-left: 1em; border-left: 3px solid var(--accent); }
   .muted { color: var(--muted); }
   a { color: var(--accent); }
 </style>
@@ -22,6 +23,7 @@
   <p class="muted">Life in the UK test practice for Android phones and tablets</p>
 
   <p>Need help? Email <a href="mailto:support@steadylamp.com">support@steadylamp.com</a>. We usually reply within two working days.</p>
+  <p><strong><a href="privacy-policy.html#delete-data">Delete your data or request deletion</a></strong> for Practice: Life in UK Test 2026 on Android.</p>
   <p class="muted">Using an iPhone or iPad? See the <a href="../support.html">iPhone and iPad support page</a>.</p>
 
   <h2>Frequently asked questions</h2>
@@ -47,7 +49,7 @@
     <p>Prices are for the UK and may vary in other countries; Google Play shows you the price before you buy. Payment is taken from your Google Account, with the payment method you use on Google Play, when you confirm the purchase. A subscription renews at the end of each week or month until you cancel it. There are no free trials.</p>
   </details>
 
-  <details>
+  <details id="cancel-subscription">
     <summary>How do I cancel a subscription?</summary>
     <p>Subscriptions are managed by Google Play. On your phone, open the <strong>Play Store</strong> app, tap your profile picture, then <strong>Payments &amp; subscriptions → Subscriptions</strong>, choose the Full Access subscription for Practice: Life in UK Test and tap <strong>Cancel subscription</strong>. You can also use Google Play's <a href="https://play.google.com/store/account/subscriptions">subscriptions page</a>, or <strong>Settings → Manage subscription</strong> in the app.</p>
     <p>You keep Full Access until the end of the week or month you've paid for, and you won't be charged again. Your progress stays on your phone.</p>
@@ -71,8 +73,9 @@
   </details>
 
   <details>
-    <summary>My purchase says it's waiting for approval</summary>
-    <p>Some payment methods, such as paying with cash at a shop, take time to go through, and a family manager may need to approve a purchase. Full Access unlocks by itself as soon as Google Play confirms it. You can check the order in the Play Store app under <strong>Payments &amp; subscriptions → Budget &amp; history</strong>.</p>
+    <summary>What if my order is pending or Full Access is still locked?</summary>
+    <p>Check the order in the Play Store app under <strong>Payments &amp; subscriptions → Budget &amp; history</strong> before buying again. If payment or approval is pending, wait for confirmation. In Android 3.4 the app may pause new purchases while it checks your order, even after you reopen it.</p>
+    <p>If Google Play shows the order as paid or cancelled, check your connection and make sure Google Play is using the Google Account you used for the order. Choose <strong>Settings → Restore purchases</strong> to check again. A cancelled order can take several checks to clear. If the app still shows a pending order or a paid purchase stays locked, use <strong>Settings → Help → Contact support</strong>. Please leave out passwords and card details.</p>
   </details>
 
   <details>
@@ -92,6 +95,16 @@
   </details>
 
   <details>
+    <summary>Does the example question count towards my score?</summary>
+    <p>No. The <strong>Try a question</strong> example in Android 3.4 leaves your progress unchanged. Pick an answer to see the explanation or tap <strong>Continue</strong> to skip it.</p>
+  </details>
+
+  <details>
+    <summary>Why do my reminders arrive less often?</summary>
+    <p>In Android 3.4, study reminders rotate questions and become less frequent after a break. The app may skip a reminder if you have already studied that day. Reminders stop when you tell the app you passed. Check <strong>Daily study reminder</strong> and the time in Settings, and check that Android allows notifications.</p>
+  </details>
+
+  <details>
     <summary>I'm not getting reminders</summary>
     <p>Reminders are notifications, so the app needs permission to send them. On Android 13 and later, allow notifications when the app asks, or later in your phone's <strong>Settings → Apps → Life in UK → Notifications</strong>. Some phones also hold back reminders to save battery: if they still don't arrive, set the app's battery use to <strong>Unrestricted</strong> under <strong>Settings → Apps → Life in UK → Battery</strong>. Reminders are set again by themselves after your phone restarts.</p>
     <p>If reminders arrive, but late: on Android 14 and later, allow the app to set them on the minute. Open your phone's <strong>Settings → Apps → Special app access → Alarms &amp; reminders</strong> (or search Settings for "Alarms"), choose Life in UK and turn on <strong>Allow setting alarms and reminders</strong>. Without it, Android may deliver a reminder up to an hour late.</p>
@@ -107,7 +120,39 @@
     <p>Please tell us: tap "Report a problem" under the question's explanation, which starts an email with the question's details. We'll check it against the handbook. Note that the test follows the handbook, which was written in 2013. Where real life has changed since, the app shows a note explaining the difference.</p>
   </details>
 
-  <p class="muted">Privacy: the app collects no personal data. See our <a href="privacy-policy.html">privacy policy</a>.</p>
+  <h2>Reporting and privacy</h2>
+
+  <details>
+    <summary>How do I change what the app reports?</summary>
+    <p>Open <strong>Settings → Privacy</strong>. Android 3.1 has one usage switch. Android 3.4 has two separate choices.</p>
+    <ul>
+      <li><strong>Share anonymous usage data</strong> starts on in both versions. Reports can start before you reach Settings. PostHog receives your IP address and usage and crash reports with a random ID for this installation. We use these reports to measure campaign performance and improve the app. Reports can include practice and mock scores, how soon your test is, whether you answered a reminder correctly, where you found the app and purchase activity.</li>
+      <li><strong>Allow Google Analytics</strong> starts off in 3.4. The released 3.1 app did not have Google Analytics configured. If you opt in, Google Analytics for Firebase can receive app opens, usage, checkout starts, a random installation ID, device details and approximate location from your IP address. Google may also record purchases automatically. We use Analytics to understand app use and checkout and measure campaign performance. You can withdraw consent at any time by turning this switch off.</li>
+    </ul>
+    <p>Our Analytics property has one Google Ads link with ad personalisation enabled. Android 3.4 separately denies ad storage, use of user data for advertising and ad personalisation. See our <a href="privacy-policy.html#google-sharing">Google Ads and data sharing settings</a>.</p>
+    <p>You can turn both off and still study, buy and restore Full Access. Google Play still handles purchases. You can still send feedback. A report already on its way may arrive, and the switches do not delete earlier reports.</p>
+  </details>
+
+  <details id="analytics-retry">
+    <summary>Why do I see a retry button instead of the Google Analytics switch?</summary>
+    <p>Android 3.4 shows this warning in <strong>Settings → Privacy</strong> while a saved request to turn off Google Analytics is unfinished, even after you reopen the app.</p>
+    <blockquote>We couldn't finish turning off Google Analytics. Check Google Play services and try again. Retrying won't turn Analytics on.</blockquote>
+    <p>Check Google Play services, then tap <strong>Retry turning off Google Analytics</strong>. If the service was unavailable, the app can also retry once automatically when you open or return to the app with the service available. If the warning stays, use <strong>Settings → Help → Contact support</strong>.</p>
+    <p>When the app finishes these steps on your device, <strong>Allow Google Analytics</strong> returns switched off. You would need to turn it on separately to allow reporting again. The switch cannot confirm that Google’s software stopped collecting, that Google received the reset or that every waiting event was cleared.</p>
+  </details>
+
+  <details>
+    <summary>What happens when I enter my real test result?</summary>
+    <p>Android 3.1 could include your real test result and activity on the congratulations screen in usage reports. Android 3.4 excludes both. With usage sharing on, it can still report that you opened the reminder asking how the test went, without your answer. You can choose to share your news yourself. Updating leaves earlier reports in place.</p>
+    <p>The app uses your result to adjust reminders. <strong>Settings → Reset all progress</strong> keeps your test date and real test result. Android backup or transfer can include both.</p>
+  </details>
+
+  <details>
+    <summary>Why is my email address still showing?</summary>
+    <p>Daily question emails are paused. Android 3.1 may still show the sign-up switch. Android 3.4 takes no new sign-ups, but an earlier address may still be saved on your device. To opt out, use <strong>Settings → Help → Contact support</strong>. Uninstalling the app does not unsubscribe you.</p>
+  </details>
+
+  <p class="muted">Read our <a href="privacy-policy.html">Android privacy policy</a> for details of what we collect, your choices and how to contact us.</p>
   <p class="muted">Life in UK Practice is made by <a href="https://steadylamp.com">Steady Lamp Ltd</a>, registered in England and Wales, company number 17533499. Registered office: 128 City Road, London EC1V 2NX.</p>
 </main>
 </body>
