@@ -75,7 +75,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Life in UK Practice (iOS) · Last updated 14 December 2026</p>
+  <p class="muted">Life in UK Practice (iOS) · Last updated 17 December 2026</p>
 
   <p>This policy explains how the Life in UK Practice app for iPhone and iPad ("the app") — listed on the UK App Store as "Life in UK Test 2027 Exam Prep" (and previously or in some regions as "Practice: Life in UK Test" followed by the year) — handles your information. On your Home Screen and in your device's Settings app, it appears as "Life in UK".</p>
 
@@ -83,8 +83,9 @@
     <p><strong>Key points</strong></p>
     <ul>
       <li><strong>No user accounts and no in-app adverts.</strong> Your individual answers and saved questions are stored on your device and in any backups you enable. Usage reports can include summary scores and study milestones.</li>
-      <li><strong>Optional ad measurement is off by default.</strong> In version 3.3, you can allow Branch to measure results from our adverts. This requires a separate choice in the app, iOS tracking permission and usage sharing. Version 3.1 and earlier do not use Branch.</li>
-      <li><strong>Usage reports and ad measurement.</strong> Version 3.3 starts with these choices off, including after an upgrade. You can share usage and crash reports, then decide separately whether to allow Apple and Google ad measurement or Branch measurement. You can change your choices in Settings at any time.</li>
+      <li><strong>In version 3.4, partner ad measurement starts off.</strong> If you allow it, AppsFlyer can tell OpenAI about your install and first eligible payment if it matches them to a ChatGPT advert. This can reveal that you installed this study app even if you never pay.</li>
+      <li><strong>Usage sharing is a separate choice in 3.4.</strong> Turning it off stops usage and crash reports and Apple and Google ad measurement. To stop AppsFlyer too, turn off “Allow partner ad measurement” in Settings.</li>
+      <li><strong>On an older version?</strong> Version 3.3 uses Branch and requires usage sharing for partner ad measurement. Version 3.1 and earlier use one usage switch and neither partner.</li>
       <li><strong>Daily question emails are paused.</strong> New sign-ups and in-app unsubscribes are unavailable while the email service is paused. Study reminders are separate and run locally on your device.</li>
     </ul>
   </div>
@@ -93,7 +94,9 @@
     <p>Contents</p>
     <ul>
       <li><a href="#who-we-are">Who we are</a></li>
-      <li><a href="#optional-partner-ad-measurement">Optional partner ad measurement in version 3.3</a></li>
+      <li><a href="#appsflyer">Optional partner ad measurement in version 3.4 (AppsFlyer)</a></li>
+      <li><a href="#appsflyer-withdrawal">How to stop AppsFlyer measurement</a></li>
+      <li><a href="#optional-partner-ad-measurement">Optional partner ad measurement in version 3.3 (Branch)</a></li>
       <li><a href="#usage-and-analytics">Usage analytics, crash reports and independent ad measurement</a></li>
       <li><a href="#feedback-and-contact">Feedback, support emails and paused daily emails</a></li>
       <li><a href="#stored-on-device">Information stored on your device</a></li>
@@ -110,11 +113,38 @@
   <h2 id="who-we-are">Who we are</h2>
   <p>Calvin Holloway, a sole trader based in the United Kingdom, publishes the app and is the data controller for the iOS app. Postal address: 128 City Road, London EC1V 2NX, United Kingdom. Contact: <a href="mailto:support@steadylamp.com">support@steadylamp.com</a>.</p>
 
-  <h2 id="optional-partner-ad-measurement">Optional partner ad measurement in version 3.3</h2>
-  <p>Live partner ad measurement requires a verified App Store installation of version 3.3 with Branch included. TestFlight and sandbox purchases do not count as live conversions.</p>
+  <h2 id="appsflyer">Optional partner ad measurement in version 3.4 (AppsFlyer)</h2>
+  <p>We use AppsFlyer instead of Branch to learn which adverts lead to installs and purchases. You can study and buy Full Access either way. A choice you made for Branch in 3.3 does not give AppsFlyer permission.</p>
+
+  <h3>How you choose</h3>
+  <p>On a new installation, you may see a notice on the test date screen. Tap <strong>Details</strong> to read more. When the notice is shown, continuing with or without a date can bring up Apple’s tracking question. If the notice does not fit or the installation check is still running when you continue, setup goes ahead without that question. Tapping Continue alone gives no permission. Choose <strong>Allow</strong> to opt in or <strong>Ask App Not to Track</strong> to leave measurement off.</p>
+  <p>You can also use <strong>Allow partner ad measurement</strong> in the app’s Settings or under <strong>Ad measurement options</strong> on the welcome screen. The app needs your choice, iOS tracking permission and a verified App Store installation. Enabling tracking in your device’s Settings alone does not opt you in. If the app cannot verify the installation, even a saved “yes” stays inactive until verification succeeds. You can still switch it off. TestFlight and sandbox installations do not send reports to AppsFlyer.</p>
+
+  <h3>What AppsFlyer receives</h3>
+  <p>With permission, AppsFlyer can record when you install and open the app, even if it finds no matching advert. It can receive device and installation identifiers, including its own install ID and Apple’s advertising identifier (IDFA). It receives your IP address and user agent (device and software details) for matching. It can estimate your location from your IP address.</p>
+  <p>AppsFlyer may also receive your device model, software version, language, screen size, network and App Store information. It may use details such as how long the app takes to open or your battery level to detect fraud.</p>
+  <p>If you make your first eligible Full Access payment after measurement starts, the app may tell AppsFlyer whether you bought Lifetime or started a paid subscription. The app checks your Full Access purchase history on your device. It skips payments if it finds a previous purchase or cannot verify eligibility. It also excludes free trials, renewals, upgrades, restores, offers, family sharing and payments already refunded or revoked when checked. A later refund cannot recall a report.</p>
+  <p>For this event, the app sends just the event name, which tells AppsFlyer the type of payment. We do not add your name, email, account ID, citizenship or immigration status, answers, scores, study progress, help language, test date, receipt, transaction number, price, currency or payment details. AppsFlyer can add identifiers and technical information automatically.</p>
+
+  <h3>What AppsFlyer can send to OpenAI</h3>
+  <p>AppsFlyer estimates whether a ChatGPT advert led to your install. On iOS this is a probability-based match and can be wrong. We ask AppsFlyer to send OpenAI only the following events that it attributes to ChatGPT adverts. OpenAI uses these reports to measure and improve ChatGPT ads.</p>
+  <ul>
+    <li><strong>An install.</strong> This can tell OpenAI you installed this study app even if you never pay.</li>
+    <li><strong>A first eligible payment.</strong> This can tell OpenAI you bought Lifetime or started a paid subscription in this app.</li>
+  </ul>
+  <p>Reports can include the event time, an advert click reference and other available identifiers, including your IP address and user agent. These can help OpenAI connect the event to an advert you clicked. We have switched off AppsFlyer’s advanced matching option for contact details such as email addresses and phone numbers. This does not remove the connection and device details above.</p>
+  <p>We have not selected app opens, unmatched activity or activity attributed to other sources for forwarding. We have also excluded purchase values and revenue in the partner settings.</p>
+
+  <h3 id="appsflyer-withdrawal">How to stop AppsFlyer measurement</h3>
+  <p>Turn off <strong>Allow partner ad measurement</strong> in the app’s Settings or turn off <strong>Allow Tracking</strong> for <strong>Life in UK</strong> in your device’s Settings. Turning off <strong>Share usage data</strong> does not stop AppsFlyer.</p>
+  <p>Once AppsFlyer has been set up, the app stops it when you switch off partner measurement or the app detects that tracking permission has been withdrawn. It will not restart AppsFlyer on this installation, even if you later allow tracking again. Pending reports may still go through. Withdrawal does not erase information already sent.</p>
+  <p>AppsFlyer and OpenAI may process information outside the UK. OpenAI generally acts as a separate data controller for conversion reports. Its <a href="https://openai.com/policies/ad-tools-dpa/">Ad Tools Data Processing Addendum</a> identifies OpenAI OpCo, LLC as the company processing UK data and describes the standard contractual clauses for UK transfers. See also <a href="https://openai.com/policies/privacy-policy/">OpenAI’s Privacy Policy</a> and <a href="https://www.appsflyer.com/legal/services-privacy-policy/">AppsFlyer’s Services Privacy Policy</a>. You can <a href="#your-rights">contact us about your data</a>.</p>
+
+  <h2 id="optional-partner-ad-measurement">Optional partner ad measurement in version 3.3 (Branch)</h2>
+  <p>Version 3.3 still includes Branch. We cancelled our Branch trial. An installed copy can still try to send reports if you opted in. We cannot confirm which reports Branch accepts. TestFlight and sandbox purchases do not count as live conversions.</p>
 
   <h3 id="partner-opt-in">Separate opt-in, iOS tracking permission and usage sharing</h3>
-  <p>You can use every study feature in the app without allowing partner ad measurement. This setting starts <strong>off by default</strong> and is separate from general usage sharing.</p>
+  <p>You can use every study feature in the app without allowing partner ad measurement. In 3.3 the partner switch starts <strong>off by default</strong> and only works while usage sharing is on.</p>
   <p>Optional live partner ad measurement activates only on a verified App Store installation when all three settings below are on at the same time.</p>
   <ul>
     <li>You switch on <strong>"Allow partner ad measurement"</strong> in <strong>Settings</strong> under <strong>Partner ad measurement (optional)</strong>, or via <strong>"Ad measurement options"</strong> during initial setup.</li>
@@ -133,8 +163,8 @@
   </ul>
   <p>If you make your <strong>first eligible paid Full Access purchase</strong> after opting in, the app tells Branch only whether a one-off purchase (such as Lifetime) or a paid subscription occurred. We exclude free trials, renewals, upgrades, restores, offer codes, family-shared access and transactions already revoked or refunded when checked. We also exclude purchases if we find an earlier purchase. If you later receive a refund, that does not remove an event already sent.</p>
 
-  <h3 id="openai-postbacks">What Branch may send to OpenAI</h3>
-  <p><strong>No events are sent to OpenAI until partner event forwarding is configured in Branch.</strong> Once configured, Branch can tell OpenAI about eligible installs and first payments attributed to our ChatGPT adverts. We use these reports to measure which adverts work. Reports can include the following details.</p>
+  <h3 id="openai-postbacks">Branch and OpenAI</h3>
+  <p>At our last check, event forwarding from Branch to OpenAI was off. When enabled, Branch can report events attributed to our ChatGPT adverts to measure and improve those adverts. Depending on the settings, reports can include the following details.</p>
   <ul>
     <li>An event reference, timestamp and generic event type, such as a first eligible paid purchase or paid subscription (and eligible installs only if install forwarding is separately enabled).</li>
     <li>An advert click reference, such as OpenAI's click reference parameter, if available.</li>
@@ -142,13 +172,13 @@
   </ul>
 
   <h3 id="pre-install-links">Advert links clicked before installation</h3>
-  <p>If you tap an advert link (for example in ChatGPT) before downloading the app, that link may pass through Branch before opening the App Store. That pre-install click occurs outside the app, before you install it or give any consent in the app. When it happens, Branch can receive your IP address, browser or device details and campaign or click parameters from the link.</p>
+  <p>Some earlier adverts used Branch links. If you followed one before installing the app, your click passed through Branch outside the app, before you could make any choice in the app. Branch could receive your IP address, browser or device details and campaign or click parameters from the link.</p>
 
   <h3 id="excluded-partner-fields">Information we do not add to partner events</h3>
   <p>We do <strong>not</strong> add your name, email address, citizenship or immigration status, answers to questions, mock test scores, study progress, chosen help language, test date, plan name, price, currency, order or transaction number, payment details or account identifier to Branch or OpenAI conversion events. Even without those details, a conversion event still indicates that a first eligible paid purchase or paid subscription took place in this study app.</p>
 
   <h3 id="partner-policies-and-withdrawal">Withdrawing consent, re-consent and partner policies</h3>
-  <p>You can stop future partner ad measurement from the app at any time in any of three ways.</p>
+  <p>In version 3.3, you can stop future Branch measurement in any of three ways.</p>
   <ul>
     <li>Turn off <strong>"Allow partner ad measurement"</strong> in the app's <strong>Settings</strong> under <strong>Partner ad measurement (optional)</strong>.</li>
     <li>Turn off usage sharing under <strong>Settings → Privacy</strong> in the app.</li>
@@ -158,6 +188,7 @@
   <p>Branch and OpenAI may process data outside the United Kingdom, including in the United States. To see how they handle and retain data, and how to use their privacy options, read <a href="https://legal.branch.io/saas/privacy-policy/">Branch's Privacy Policy</a>, <a href="https://help.branch.io/account-hub/docs/data-retention-policy">Branch's Data Retention Policy</a> and <a href="https://openai.com/policies/privacy-policy/">OpenAI's Privacy Policy</a>.</p>
 
   <h2 id="usage-and-analytics">Usage analytics, crash reports and independent ad measurement</h2>
+  <p><strong>Version 3.4.</strong> On a new installation, usage sharing and Apple and Google ad measurement start off. We keep valid choices you made for these two settings in 3.3. “Share usage data” enables usage, purchase and crash reports to PostHog. Measuring Apple and Google adverts also requires “Allow Apple Ads and Google ad measurement”. Turning off usage sharing turns off that second switch too. Neither switch changes your <a href="#appsflyer">AppsFlyer choice</a>.</p>
   <p><strong>Version 3.3.</strong> Usage sharing starts off even if you used an earlier version. If you choose to share usage data, the app sends usage, purchase and crash reports to PostHog. To measure Apple and Google adverts, you also need to turn on <strong>“Allow Apple Ads and Google ad measurement”</strong> under <strong>Ad measurement (optional)</strong>. This is separate from measuring ChatGPT adverts through Branch. Turning off usage sharing stops both types of ad measurement. Switching usage sharing back on does not turn either of them back on.</p>
   <p><strong>Version 3.1 and earlier.</strong> Where these features are available, the app uses one switch in Settings → Privacy called “Share anonymous usage data”. It starts on and controls usage reports, crash reports and Apple and Google ad measurement together. The reports use installation identifiers, so they can link events from the same installation.</p>
 
@@ -180,24 +211,25 @@
   <p>We configure Firebase with IDFV collection, ad personalisation signals, automatic screen reporting and default Firebase data collection switched off, and include Google's SKAdNetwork identifier so Apple can report aggregate Google Ads installs. When enabled, Google receives a Firebase app-instance identifier, your IP address (from which Google derives an approximate city-level location) and technical SDK diagnostics. We do not send Google your name, email address, answers or test date. Google may process this data outside the United Kingdom. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a> for how Google handles data. Turning off ad measurement for Apple and Google switches off Firebase Analytics collection from the app going forward, without deleting data already sent to Google.</p>
 
   <h3 id="crash-reports">Crash reports</h3>
-  <p>From version 1.6, if the app crashes while usage sharing is on, iOS MetricKit provides a crash diagnostic (usually the next time you open the app) that the app sends to PostHog under the same random installation identifier. The report contains the crash type, a short technical message, app and iOS versions and technical call-stack references, and never includes your answers, anything you typed, your name, your email address or your test date. When usage sharing is off, crash diagnostics are discarded and not sent.</p>
+  <p>From version 1.6, if the app crashes while usage sharing is on, iOS MetricKit provides a crash diagnostic (usually the next time you open the app) that the app sends to PostHog under the same random installation identifier. The report contains the crash type, a short technical message, app and iOS versions and technical call-stack references. The app does not add your answers, name, email address or test date as crash report fields. When usage sharing is off, crash diagnostics are discarded and not sent.</p>
 
   <h3 id="purchase-analytics">Purchase analytics and App Store Server Notifications</h3>
   <p>From version 1.5, when you buy Full Access while usage sharing is on, the app passes the same random installation identifier to Apple as a purchase token. This lets us match Apple's server notices about renewals, cancelled trials and refunds to installation-level purchase counts in our analytics. When usage sharing is off, no identifier is attached to purchases.</p>
 
   <h3 id="stopping-usage-sharing">Turning off usage sharing</h3>
-  <p>Turn off usage sharing under <strong>Settings → Privacy</strong>. The app clears queued usage events, cancels any pending Apple Ads lookup and stops Firebase Analytics collection, future crash reports and analytics tokens on new purchases. In version 3.3 this also stops sharing with Branch. Turning it off does not delete events already sent.</p>
+  <p>Turn off usage sharing under <strong>Settings → Privacy</strong>. The app clears queued usage events, cancels any pending Apple Ads lookup and stops Firebase Analytics collection, future crash reports and analytics tokens on new purchases. In 3.4, <a href="#appsflyer-withdrawal">stop AppsFlyer separately</a>. In 3.3 turning off usage sharing also stops sharing with Branch. Turning it off does not delete events already sent.</p>
 
   <h2 id="feedback-and-contact">Feedback, support emails and paused daily emails</h2>
 
   <h3 id="feedback">Feedback you send in the app</h3>
-  <p>From version 1.5, if you write a message in <strong>Settings → Send feedback</strong> and tap <strong>Send</strong>, the message is sent to PostHog with basic app and device details (app version, iOS version, device type, help language, device language code and Full Access status) so we can improve the app. Because you actively choose to send it, feedback is still sent if usage sharing is off. In that case it goes with a one-off random identifier and without your installation identifier or install attribution details, so it cannot be joined to your install's usage events. Feedback is not linked to your name or email address, so we cannot reply. Please do not include personal details, and email <a href="mailto:support@steadylamp.com">support@steadylamp.com</a> instead if you want a reply.</p>
+  <p>If you write a message in <strong>Settings → Send feedback</strong> and tap <strong>Send</strong>, the app sends it to PostHog to help us improve the app. It includes app and iOS versions, device type, language settings, Full Access status and, where applicable, which version of the plans screen you were assigned.</p>
+  <p>With usage sharing on, feedback includes the same random installation ID as your usage reports. It can also include Apple Ads attribution if you enabled that option. With usage sharing off, you can still send feedback. The app uses a one-off ID and leaves out your installation ID and advert attribution. We do not add your name or email address. Please leave personal details out of your message. For a reply, email <a href="mailto:support@steadylamp.com">support@steadylamp.com</a>.</p>
 
   <h3 id="daily-email">Question of the day by email (paused)</h3>
   <p>Optional daily practice question emails are <strong>paused</strong>. Earlier versions of the app (from version 1.5) offered an off-by-default switch, <strong>"Email me a question a day"</strong>, which sent an entered email address to our website (<code>lifeintheukquestions.co.uk</code>) to confirm the address before emailing one practice question a day.</p>
   <p>While the service is paused, new sign-ups and in-app unsubscribes are unavailable and no daily question emails are sent.</p>
   <ul>
-    <li>In version 3.3, if you have not previously saved an email address on your device, this section is hidden in Settings. In earlier versions, the switch may still appear in Settings, though sign-ups and in-app unsubscribes do not work while paused.</li>
+    <li>In versions 3.3 and 3.4, if you have not previously saved an email address on your device, this section is hidden in Settings. In earlier versions, the switch may still appear in Settings, though sign-ups and in-app unsubscribes do not work while paused.</li>
     <li>The app does not send a saved email address to the daily email service while it is paused. If you signed up before the pause, the service may already have a copy.</li>
     <li>If you previously signed up and want your email address removed, email <a href="mailto:support@steadylamp.com">support@steadylamp.com</a> or visit our <a href="https://lifeintheukquestions.co.uk/support">support page</a>.</li>
   </ul>
@@ -210,6 +242,7 @@
   <p>To work, the app saves the following locally on your device.</p>
   <ul>
     <li>Your answers, study progress, saved questions, flashcards, notes read, mock test results and your real test outcome if you choose to record it.</li>
+    <li>In 3.4, your privacy choices and records used to prevent repeat payment reports and to keep AppsFlyer off after withdrawal.</li>
     <li>Your preferences, such as your test date, reminder time, haptics, read-aloud, appearance and help language.</li>
     <li>Whether you have Full Access and, if you previously entered one while daily emails were active, any saved daily-email address.</li>
   </ul>
@@ -225,18 +258,19 @@
   <p>The app is a general study aid for people preparing for the Life in the UK test and is not directed at children. We do not knowingly ask children for personal information. If you believe a child has sent us personal information, for example by email, please contact <a href="mailto:support@steadylamp.com">support@steadylamp.com</a> so we can remove it.</p>
 
   <h2 id="retention">Why we use this information and how long we keep it</h2>
-  <p>We rely on your consent for optional usage reporting and ad measurement in version 3.3 and for daily question emails. We rely on our legitimate interests to answer support requests and act on feedback. In version 3.1 and earlier we have also relied on legitimate interests for app improvements, crash reports and measuring adverts. You can contact us to object to these uses.</p>
+  <p>We rely on your consent for optional usage reporting and ad measurement in versions 3.3 and 3.4 and for daily question emails. We rely on our legitimate interests to answer support requests and act on feedback. In version 3.1 and earlier we have also relied on legitimate interests for app improvements, crash reports and measuring adverts. You can contact us to object to these uses.</p>
   <p>We apply the following retention limits.</p>
   <ul>
     <li>We keep usage counts, crash reports and in-app feedback for up to 12 months. We keep support correspondence for up to 12 months after the conversation ends.</li>
     <li>The daily email service keeps an address while you are subscribed. We delete your address within 30 days if you unsubscribe or never confirm. While the service is paused, please contact us directly to request removal.</li>
     <li>The retention period for Google Analytics exploration reports is two months. We keep aggregate totals separately.</li>
   </ul>
-  <p>For information about retention by Branch and OpenAI, see the <a href="#partner-policies-and-withdrawal">partner policies</a> above. You can also ask us about retention and the safeguards that apply to transfers outside the UK.</p>
+  <p>AppsFlyer says it normally keeps data about individual users for up to 24 months, with exceptions for customer instructions or where the law allows or requires longer retention. Its <a href="https://support.appsflyer.com/marketers/docs/user-level-data-retention">retention guidance</a> explains how periods vary by partner and integration and gives a separate limit of 25 months for aggregate figures.</p>
+  <p>For partner retention and privacy options, see the policies for <a href="#appsflyer-withdrawal">AppsFlyer and OpenAI in 3.4</a> and <a href="#partner-policies-and-withdrawal">Branch and OpenAI in 3.3</a>. You can also ask us about retention and the safeguards that apply to transfers outside the UK.</p>
 
   <h2 id="your-rights">Your rights and how to contact us</h2>
   <p>You can contact us to ask about personal data we hold about you, including requests to access, correct, delete or restrict it, to object to how it is used or to withdraw permission you have given. Email <a href="mailto:support@steadylamp.com">support@steadylamp.com</a> or write to the postal address in <a href="#who-we-are">Who we are</a>.</p>
-  <p>Because in-app analytics and attribution events use random or device-level identifiers rather than your name or email address, we may need extra details to find relevant records or may not be able to identify them directly. Stopping sharing in the app does not automatically erase data already received by third parties such as Branch, OpenAI, PostHog, Google or Apple, and you can also use the privacy options described in their policies linked above.</p>
+  <p>Because in-app analytics and attribution events use random or device-level identifiers rather than your name or email address, we may need extra details to find relevant records or may not be able to identify them directly. Stopping sharing in the app does not automatically erase data already received by third parties such as AppsFlyer, Branch, OpenAI, PostHog, Google or Apple, and you can also use the privacy options described in their policies linked above.</p>
   <p>You can also contact or complain to the UK Information Commissioner's Office at <a href="https://ico.org.uk/">ico.org.uk</a>.</p>
 
   <h2 id="changes">Changes to this policy</h2>
